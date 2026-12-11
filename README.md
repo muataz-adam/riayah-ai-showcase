@@ -49,6 +49,17 @@ The diagram is a deliberately simplified illustration, not a deployment topology
 - [Capabilities, status and limitations](docs/capabilities-and-limitations.md)
 - [Publication and ownership notice](NOTICE.md)
 
+## Intellectual property
+
+Muataz Adam Fallatah is listed as the author and rights holder of two software works associated with RiayahAI registered with the Saudi Authority for Intellectual Property (SAIP).
+
+| Registered work (English rendering) | Registration date |
+| --- | --- |
+| Riayah AI — Riayah Plus | November 24, 2025 |
+| Riayah Plus Medical Artificial Intelligence System | May 6, 2026 |
+
+Both certificates identify the category as computer software and applications. The registrations relate to the deposited versions and do not themselves authorize exploitation, circulation, display or publication, or establish clinical validation or medical regulatory approval. Original certificates and registration identifiers are not published here.
+
 ## Publication boundaries
 
 This repository contains selected public-facing documentation and a conceptual diagram only. Proprietary implementation, internal prompts, model routing logic, medical rules, credentials, infrastructure details and private datasets are intentionally excluded. No open-source license is granted here.
