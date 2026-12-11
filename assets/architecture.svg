@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="460" viewBox="0 0 1200 460" role="img" aria-labelledby="title desc">
+<title id="title">Riayah AI conceptual architecture</title><desc id="desc">A web interface communicates with application services that coordinate AI assistance and data services. This is a conceptual overview only.</desc>
+<rect width="1200" height="460" rx="18" fill="#0B1520"/><rect x="0" y="0" width="1200" height="7" fill="#5EEAD4"/>
+<g font-family="Arial, sans-serif"><text x="56" y="65" fill="#F1F5F9" font-size="32" font-weight="bold">Riayah AI / Architecture overview</text><text x="56" y="102" fill="#A5BBC8" font-size="20">Conceptual responsibilities · not a deployment diagram</text>
+<g fill="#132B38" stroke="#39616A" stroke-width="2"><rect x="55" y="168" width="255" height="132" rx="12"/><rect x="390" y="168" width="290" height="132" rx="12"/><rect x="775" y="136" width="370" height="100" rx="12"/><rect x="775" y="264" width="370" height="100" rx="12"/></g>
+<g fill="#5EEAD4" font-size="22" font-weight="bold"><text x="80" y="215">Web interface</text><text x="415" y="215">Application services</text><text x="800" y="174">AI assistance</text><text x="800" y="302">Data services</text></g>
+<g fill="#E2E8F0" font-size="19"><text x="80" y="251">React</text><text x="415" y="251">Python / FastAPI</text><text x="800" y="205">Retrieval and processing</text><text x="800" y="333">Application persistence</text></g>
+<g stroke="#5EEAD4" stroke-width="3" fill="none" stroke-linecap="round"><path d="M310 234H390 M378 227L390 234L378 241"/><path d="M680 234H730V186H775 M763 179L775 186L763 193"/><path d="M730 234V314H775 M763 307L775 314L763 321"/></g>
+<text x="56" y="414" fill="#A5BBC8" font-size="18">Public abstraction · internal implementation and sensitive details omitted</text></g></svg>
